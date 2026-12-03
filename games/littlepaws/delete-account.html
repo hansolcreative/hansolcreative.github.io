@@ -22,42 +22,56 @@
   <div class="crumb"><img src="../../resources/logos/littlepaws.png" alt="" class=""><span><span data-l="ko">마을은 오늘도 바빠</span><span data-l="en">Little Paws, Busy Days</span></span></div>
   <nav class="tabs"><a href="privacy.html"><span data-l="ko">개인정보 처리방침</span><span data-l="en">Privacy Policy</span></a><a href="terms.html"><span data-l="ko">이용약관</span><span data-l="en">Terms of Service</span></a><a href="#" aria-current="page"><span data-l="ko">계정 및 데이터 삭제</span><span data-l="en">Account & Data Deletion</span></a></nav>
   <article data-l="ko" lang="ko"><h1>계정 및 데이터 삭제 요청</h1>
-<p class="meta">마을은 오늘도 바빠에서 사용하는 계정과 관련 데이터의 삭제를 요청하는 방법입니다.</p>
-<div class="note warn">삭제된 계정과 게임 데이터, 구매한 아이템은 복구할 수 없습니다.</div>
+<p class="meta">마을은 오늘도 바빠의 계정과 관련 데이터를 삭제하는 방법입니다. 시행일 2026-12-04</p>
+<div class="note warn">삭제된 계정과 서버의 게임 데이터, 구매로 받은 재화는 되돌릴 수 없습니다.</div>
 <h2>게임 안에서 삭제하기</h2>
-<p>게임 설정 화면에 계정 삭제 메뉴(예: 설정 → 계정 및 데이터 삭제)가 있으면 그곳에서 바로 삭제할 수 있습니다. 서버의 게임 데이터와 계정이 즉시 삭제되고 기기의 진행 상황도 초기화됩니다. 메뉴가 없다면 아래 이메일로 요청해 주세요.</p>
+<ol><li>화면 왼쪽 위 마을 이름을 눌러 <strong>마을지기 수첩</strong>을 엽니다.</li><li><strong>설정</strong> → <strong>계정·기타</strong> → <strong>계정 삭제</strong>를 누릅니다.</li><li>확인 창에서 <strong>삭제</strong>를 누릅니다.</li></ol>
+<p>인터넷에 연결되어 있어야 합니다. Google Play 게임즈나 Game Center를 연결한 계정은 본인 확인 창이 한 번 더 뜰 수 있습니다. 삭제하면 서버에 저장된 마을과 계정, 그 계정에 딸린 서버 기록(결제·쿠폰 지급 기록 등)이 바로 지워집니다.</p>
+<p>삭제한 뒤에도 게임은 새 게스트 계정으로 계속됩니다. 이 기기의 마을은 기기에 남지만 새 계정으로 자동 업로드하지 않습니다. 설정에서 <strong>클라우드에 저장</strong>을 직접 누르면 그때 새 계정으로 다시 저장됩니다.</p>
+<h2>기기에 남는 데이터</h2>
+<p>계정 삭제는 서버의 데이터를 지웁니다. 아래 데이터는 기기에 남으며, 앱을 삭제하거나(Android는 앱 정보 → 저장공간 → 데이터 삭제도 가능) 직접 지워야 없어집니다.</p>
+<ul><li>이 기기의 마을 저장 파일과 게임 설정, 동의 기록</li><li>사진 모드로 저장한 사진(사진 앱의 Pictures/Little Paws 폴더 또는 사진 보관함): 사진 앱에서 지워 주세요.</li></ul>
 <h2>이메일로 요청하기</h2>
-<p><a href="mailto:hansolcreative@gmail.com">hansolcreative@gmail.com</a> 로 아래 양식을 보내 주세요. 본인 확인 후 접수일로부터 <strong>10일 이내</strong>에 처리하고 결과를 회신합니다.</p>
+<p>앱을 이미 지웠거나 게임 안에서 삭제가 되지 않으면 <a href="mailto:hansolcreative@gmail.com">hansolcreative@gmail.com</a> 로 아래 양식을 보내 주세요. 본인 확인 후 접수일로부터 <strong>10일 이내</strong>에 처리하고 결과를 회신합니다.</p>
 <pre id="tmpl-ko">[계정 삭제 요청]
 게임: 마을은 오늘도 바빠
-로그인 방식: (Google / Game Center / 게스트)
-로그인 이메일: 
-사용자 ID(UID): (게임 설정 화면에서 확인)</pre>
+계정 연결: (Google Play 게임즈 / Game Center / 연결 안 함(게스트))
+지원 코드: (마을지기 수첩 → 설정 → 계정·기타 → 지원 코드 → 복사)
+지원 코드를 모르면: 연결한 게임 계정 이름 또는 구매 주문 번호</pre>
 <button class="btn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('tmpl-ko').innerText).then(()=>{this.textContent='✓'})">양식 복사</button>
+<p class="note">게임 계정을 연결하지 않은 게스트 계정은 지원 코드나 구매 주문 번호가 없으면 회사도 찾을 수 없습니다. 앱을 지우기 전에 게임 안에서 삭제하거나 지원 코드를 적어 두세요.</p>
 <h2>삭제되는 데이터</h2>
-<ul><li>계정 식별자(UID), 로그인 이메일·이름·프로필 사진</li><li>서버에 저장된 게임 진행 데이터, 순위표 기록</li><li>푸시 알림 토큰 등 계정과 연결된 기기 식별 정보</li></ul>
+<ul><li>계정 식별자(UID)와 Firebase 계정, 계정에 연결된 Google Play 게임즈·Game Center 연결 정보(플레이어 ID, 표시 이름, 프로필 이미지)</li><li>서버에 저장된 게임 진행 데이터(마을 이름 포함), 저장 요약, 기기 모델명, 저장 시각</li><li>서버의 결제·쿠폰 지급 기록, 쿠폰 사용 기록, 서버 시각 기록</li></ul>
 <h2>보관될 수 있는 데이터</h2>
-<ul><li>인앱 결제 기록: 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 대금결제 및 재화 등의 공급에 관한 기록 5년 보관</li><li>관계 법령상 보관 의무가 있거나 부정 이용 조사 중인 경우 해당 기간 동안 보관</li><li>익명·통계 처리되어 개인을 식별할 수 없는 데이터</li></ul>
-<p class="note">게스트로만 플레이한 경우 데이터는 기기에 저장되므로, 앱을 삭제하거나 앱 데이터를 지우면 함께 삭제됩니다.</p>
+<ul><li>결제 확인 기록(UID, 스토어 거래·주문 번호, 상품 ID, 스토어, 구매 일시): 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 대금결제 기록 보관과 환불·중복 사용 등 부정 결제 확인을 위해 결제일로부터 5년 보관</li><li>서버 처리 기록(UID 포함): 30일 뒤 자동 삭제</li><li>Google Analytics for Firebase·Crashlytics 데이터: 계정이 아니라 앱 설치 단위 식별자로 저장되며 각 서비스의 보관 기간(최대 14개월, 90일)이 지나면 삭제</li><li>관계 법령상 보관 의무가 있거나 부정 이용 조사 중인 경우 해당 기간 동안 보관</li><li>익명·통계 처리되어 개인을 식별할 수 없는 데이터</li></ul>
+<h2>회사가 지울 수 없는 데이터</h2>
+<ul><li>Google Play·App Store의 구매 내역: 각 스토어 계정에서 관리합니다.</li><li>Google Play 게임즈·Game Center 프로필과 업적: 각 플랫폼 설정에서 관리합니다.</li><li>광고 ID: 기기 설정에서 삭제하거나 재설정할 수 있습니다.</li></ul>
 </article>
 <article data-l="en" lang="en"><h1>Request account and data deletion</h1>
-<p class="meta">How to request deletion of your account and related data for Little Paws, Busy Days.</p>
-<div class="note warn">Deleted accounts, game data and purchased items cannot be restored.</div>
+<p class="meta">How to delete your account and related data for Little Paws, Busy Days. Effective 2026-12-04</p>
+<div class="note warn">Deleted accounts, game data on our server and currency received from purchases cannot be restored.</div>
 <h2>Delete in the game</h2>
-<p>If the game settings have a delete option (for example, Settings → Delete Account & Data), you can delete your account there directly. Your account and the game data on our servers are deleted right away, and progress on the device is reset. Otherwise, email us.</p>
+<ol><li>Tap the village name at the top left to open the <strong>Village Keeper’s notebook</strong>.</li><li>Tap <strong>Settings</strong> → <strong>Account &amp; more</strong> → <strong>Delete account</strong>.</li><li>Tap <strong>Delete</strong> to confirm.</li></ol>
+<p>You need an internet connection. If you linked Google Play Games or Game Center, you may be asked to confirm with that account once more. Your village saved on our server, your account, and the server records tied to it (such as purchase and coupon grant records) are deleted right away.</p>
+<p>After deletion the Game continues with a new guest account. The village on this device stays on the device but is not uploaded to the new account automatically; it is saved to the new account only if you tap <strong>Save to cloud</strong> in Settings.</p>
+<h2>Data that stays on your device</h2>
+<p>Deleting your account removes data on our server. The data below stays on your device until you uninstall the app (on Android you can also use App info → Storage → Clear data) or remove it yourself.</p>
+<ul><li>The village save file on this device, game settings and consent choices</li><li>Photos saved from photo mode (Pictures/Little Paws folder or your photo library): delete them in your photo app.</li></ul>
 <h2>Request by email</h2>
-<p>Send the form below to <a href="mailto:hansolcreative@gmail.com">hansolcreative@gmail.com</a>. After verifying the request, we will complete it <strong>within 10 days</strong> and reply to you.</p>
+<p>If you have already removed the app, or deletion in the Game does not work, send the form below to <a href="mailto:hansolcreative@gmail.com">hansolcreative@gmail.com</a>. After verifying the request, we will complete it <strong>within 10 days</strong> and reply to you.</p>
 <pre id="tmpl-en">[Account deletion request]
 Game: Little Paws, Busy Days
-Sign-in method: (Google / Game Center / Guest)
-Sign-in email: 
-User ID (UID): (shown in the game's settings)</pre>
+Linked account: (Google Play Games / Game Center / not linked (guest))
+Support code: (Village Keeper’s notebook → Settings → Account & more → Support code → Copy)
+If you don't have the support code: linked game account name or purchase order number</pre>
 <button class="btn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('tmpl-en').innerText).then(()=>{this.textContent='✓'})">Copy form</button>
+<p class="note">A guest account that was never linked to a game account cannot be found without its support code or a purchase order number. Delete it in the Game before uninstalling, or write down your support code.</p>
 <h2>Data that is deleted</h2>
-<ul><li>Account identifier (UID), sign-in email, name and profile picture</li><li>Game progress stored on our servers and leaderboard records</li><li>Push tokens and other device identifiers linked to the account</li></ul>
+<ul><li>Account identifier (UID) and the Firebase account, including the linked Google Play Games / Game Center info (player ID, display name, profile image)</li><li>Game progress saved on our server (including your village name), save summary, device model, save times</li><li>Purchase and coupon grant records on our server, coupon redemption records, server clock records</li></ul>
 <h2>Data that may be kept</h2>
-<ul><li>In-app purchase records: kept for 5 years as required by the Korean Act on Consumer Protection in Electronic Commerce</li><li>Data we are legally required to keep, or that is part of an ongoing fraud investigation, for that period</li><li>Anonymized or aggregated data that cannot identify you</li></ul>
-<p class="note">If you only played as a guest, your data is stored on your device and is removed when you uninstall the app or clear its data.</p>
+<ul><li>Purchase verification records (UID, store transaction and order IDs, product ID, store, purchase time): kept for 5 years from the purchase as required by the Korean Act on Consumer Protection in Electronic Commerce and to check refunds, replayed purchases and other payment fraud</li><li>Server request logs (including UID): deleted automatically after 30 days</li><li>Google Analytics for Firebase and Crashlytics data: stored under an app-installation identifier, not your account, and deleted after each service's retention period (up to 14 months, 90 days)</li><li>Data we are legally required to keep, or that is part of an ongoing fraud investigation, for that period</li><li>Anonymized or aggregated data that cannot identify you</li></ul>
+<h2>Data we cannot delete</h2>
+<ul><li>Your purchase history in Google Play or the App Store: managed in your store account.</li><li>Your Google Play Games or Game Center profile and achievements: managed in each platform's settings.</li><li>Your advertising ID: delete or reset it in your device settings.</li></ul>
 </article>
 </main>
 <footer class="site-footer">
