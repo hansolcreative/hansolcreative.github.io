@@ -140,6 +140,43 @@
       }
     },
     {
+      "slug": "edgelord",
+      "name": {
+        "ko": "내가 버린 마검",
+        "en": "EdgeLord"
+      },
+      "logo": "resources/logos/edgelord.png",
+      "logoType": "icon",
+      "status": "upcoming",
+      "stores": {},
+      "googleLogin": true,
+      "gameCenterLogin": true,
+      "iap": true,
+      "ads": true,
+      "sharesBuild": true,
+      "processors": [
+        "google-signin",
+        "apple-game-center",
+        "admob",
+        "firebase-auth",
+        "cloud-firestore",
+        "firebase-analytics",
+        "firebase-crashlytics",
+        "google-play-billing",
+        "app-store-iap"
+      ],
+      "effective": "2026-12-31",
+      "featured": true,
+      "genre": {
+        "ko": "액션 로그라이크",
+        "en": "Action Roguelike"
+      },
+      "tagline": {
+        "ko": "적을 베어 마검을 키우고, 지난 판에 버린 내 검과 싸우는 한 손 액션 로그라이크.",
+        "en": "Grow your demon sword with every slash, then face the blade you left behind in this one-handed action roguelike."
+      }
+    },
+    {
       "slug": "fruit-toktok",
       "name": {
         "ko": "과일통통",

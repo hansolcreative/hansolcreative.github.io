@@ -63,6 +63,12 @@ export function privacy(lang, { studio, game, games }) {
       : "Game progress (levels, currencies, items, settings), guest identifier, installation ID" + (usesProc("ugs", "google-play-games") ? ", leaderboard name and score" : ""),
     ko ? "계약 이행(제15조①4호) / GDPR 6(1)(b)" : "Performance of contract (PIPA Art. 15(1)4; GDPR Art. 6(1)(b))",
   ]);
+  if (has("sharesBuild"))
+    rows.push([
+      ko ? "다른 이용자의 캐릭터와 싸우는 비실시간 대전" : "Battles against other players' characters (not in real time)",
+      ko ? "닉네임, 캐릭터 구성(검, 장비, 기술, 겉모습)과 전투 기록" : "Nickname, character setup (sword, gear, skills, appearance) and battle results",
+      ko ? "계약 이행(제15조①4호) / GDPR 6(1)(b)" : "Performance of contract (PIPA Art. 15(1)4; GDPR Art. 6(1)(b))",
+    ]);
   if (has("iap"))
     rows.push([
       ko ? "인앱 결제 처리·검증, 환불, 법정 기록 보관" : "Processing and verifying purchases, refunds, legally required records",
@@ -125,6 +131,11 @@ ${
       ? `<p>회사는 이용자의 개인정보를 판매하지 않으며, 이용자의 동의가 있거나 법률에 특별한 규정이 있는 경우(수사기관의 적법한 요청 등) 외에는 제3자에게 제공하지 않습니다. 게임 운영에 필요한 외부 서비스는 아래 <a href="#transfer">처리위탁 및 국외 이전</a>에 안내합니다.</p>`
       : `<p>We do not sell your personal information in exchange for money. We do not disclose it to third parties except with your consent or where required by law (for example, a valid legal request). The service providers we use to run the Game are listed under <a href="#transfer">Service providers & international transfers</a>. For how advertising data is treated under US state law, see <a href="#us">US residents</a>.</p>`,
   );
+
+  if (has("sharesBuild"))
+    sections.at(-1).html += ko
+      ? `<p>비실시간 대전이 있는 게임(${games.filter((g) => g.sharesBuild).map((g) => `「${g.name.ko}」`).join(", ")})에서는 로그인한 이용자의 닉네임과 캐릭터 구성이 다른 이용자의 게임 화면에 상대로 표시될 수 있습니다. 이메일 등 계정 정보는 표시되지 않습니다.</p>`
+      : `<p>In games with battles against other players' characters (${games.filter((g) => g.sharesBuild).map((g) => g.name.en).join(", ")}), the nickname and character setup of signed-in players may be shown to other players as an opponent. Account details such as your email are never shown.</p>`;
 
   // 5. Processors & cross-border transfer (제26조, 제28조의8)
   const procRows = procKeys.map((k) => {
