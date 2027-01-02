@@ -42,6 +42,11 @@ export function privacy(lang, { studio, game, games }) {
 <p>We offer our games worldwide, including Korea and the United States. See <a href="#us">US residents</a> and <a href="#eu">EEA & UK residents</a> for region-specific information.</p>`,
   );
 
+  if (game?.testBuildNote)
+    sections.at(-1).html += ko
+      ? `<p class="note">지금 내부 테스트 중인 버전에는 로그인, 서버 저장, 다른 이용자와의 대전, 광고, 실제 결제, 이용 분석 기능이 아직 없습니다. 게임 진행 데이터는 기기에만 저장됩니다. 아래 내용은 이 기능들이 들어간 버전부터 적용됩니다.</p>`
+      : `<p class="note">The version currently in internal testing does not yet include sign-in, server saves, battles against other players, ads, real purchases or analytics. Game progress is stored only on your device. The parts of this policy about those features apply from the version that adds them.</p>`;
+
   // 2. Purposes, items, legal basis
   const rows = [];
   if (has("googleLogin"))

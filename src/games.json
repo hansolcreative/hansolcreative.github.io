@@ -165,7 +165,8 @@
         "google-play-billing",
         "app-store-iap"
       ],
-      "effective": "2026-12-31",
+      "effective": "2027-01-02",
+      "testBuildNote": true,
       "featured": true,
       "genre": {
         "ko": "액션 로그라이크",
